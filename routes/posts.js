@@ -25,5 +25,5 @@ const postSchema = mongoose.Schema({
   picture: String
 })
 
-
+//hum yai aap kuch dino mai complete kr denge maybe 3 din lgenge jyada se jyada 
 module.exports = mongoose.model("post", postSchema);
